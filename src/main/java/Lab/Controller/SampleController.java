@@ -76,6 +76,6 @@ public class SampleController {
     @PostMapping(value = "/requestbody")
     public Sample postSample(@RequestBody Sample s){
         //you will need to change the method's parameters and return the extracted request body.
-        return new Sample(s.getId(), s.getText());
+        return s;
     }
 }
